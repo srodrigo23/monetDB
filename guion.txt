@@ -1,0 +1,48 @@
+MonetDB es un sistema de gestión de bases de datos relacional (RDBMS) orientado a columnas; es de código abierto.
+y conocido por su alto rendimiento y escalabilidad. 
+Utilizado en organizaciones como la NASA, el CERN y la Bolsa de Valores de Nueva York.
+
+--------------------------------------------------------------------------
+
+Ofrece una serie de características que lo hacen adecuado para manejar grandes conjuntos de datos, como ser:
+ - El almacenamiento orientado a columnas: para una recuperación de la información rápida.
+ - Procesamiento en memoria: almacenando datos a los que se accede con frecuencia en memoria, mejorando el rendimiento.
+ - Procesamiento paralelo: distribuyendo las consultas entre múltiples núcleos o servidores, mejorando aún más el rendimiento.
+
+--------------------------------------------------------------------------
+
+Es utilizado para una variedad de aplicaciones, que incluyen:
+El almacenamiento y analisis de grandes cantidades de datos.
+Generación de informes y paneles para ayudar a las empresas a tomar mejores decisiones.
+Analisis de grandes conjuntos de datos en la investigación científica.
+
+--------------------------------------------------------------------------
+pero Que son las Bases de Datos Columnares
+
+En general, las bases de datos se orientan a filas o registros donde el DBMS crea un registro para cada entrada; en este caso las bases de datos columnares hacen lo contrario: por cada entrada, hay una columna, por lo tanto, los datos de cada entrada están dispuestos uno debajo del otro.
+
+Para clarificar, mostramos aquí el sistema orientado a filas:
+
+y para La base de datos columnar se gira la misma, quedando de esta forma:
+
+--------------------------------------------------------------------------
+
+En el disco duro, los datos se representan de forma sucesiva. Como se ve a continuación:
+
+Para la base de datos columnar también se almacena la información de forma sucesiva, pero al organizar los datos de otra forma también resulta una secuencia de datos distinta.
+
+Las bd relacionales basadas en filas realizan muchas transacciones rápidamente. como ser Escribir, editar, borrar entradas.
+Las bases de datos columnares se utilizan cuando hay que analizar grandes cantidades de datos. 
+En muchos campos de aplicación los datos pasan por evaluaciones continuas y eso es mucho más rápido con sistemas basados en columnas, porque se accede menos al disco duro.
+
+En el disco Los datos de una categoría se almacenan muy próximos entre sí. 
+Si se desea leer y evaluar un registro de datos, basta con cargar un bloque y ya no es necesario leer la base de datos completa.
+
+--------------------------------------------------------------------------
+Entre las Ventajas podemos mencionar
+- Realiza operaciones de evaluación a grandes volúmenes de datos (big data) de forma eficiente.
+
+- Los datos de una columna son siempre del mismo tipo, por ejemplo, una cadena o un entero. Como todas las entradas de un tipo están próximas entre sí, se pueden comprimir de forma más eficiente.
+
+Desventajas
+- Los datos nuevos se deben distribuir a través de toda la base de datos. En esta tarea, una base de datos orientada a columnas sería más lenta que el modelo clásico.
